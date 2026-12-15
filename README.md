@@ -1,0 +1,1 @@
+# jyvaskyla-temperature-arima
