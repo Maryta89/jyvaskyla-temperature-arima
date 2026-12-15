@@ -32,6 +32,3 @@ A copy is saved in fmi_jyvaskyla_hourly.csv.
 pip install -r requirements.txt
 Then open jyvaskyla_arima.ipynb and run all cells.
 
-## AI use
-I used an AI assistant (Claude) for guidance and feedback while building
-this project. I ran the code and checked the results myself.
