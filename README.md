@@ -2,7 +2,7 @@
 
 Can a simple ARIMA model forecast the next 24 hours of temperature better
 than the simplest guess, "repeat the last value"? Tested on hourly measured
-temperature in Jyväskylä, 14 Nov - 14 Dec 2026, on each of the last 7 days.
+temperature in Jyväskylä, 14 Nov - 14 Dec 2026, on each of the last 7 days.   
 
 ![Results](linkedin_main.png)
 
