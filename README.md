@@ -21,7 +21,7 @@ The two best models were about 20% better than the naive forecast.
 - One month, one station, winter weather only.
 - The two best models are practically equal (0.01 C difference).
 - Forecasts are almost flat. Sudden weather changes are not predicted.
-- Seven test days is a small sample.
+- Seven test days is a small sample.   
 
 ## Data
 Finnish Meteorological Institute open data (hourly 2 m temperature).
