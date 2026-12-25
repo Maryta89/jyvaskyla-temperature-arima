@@ -11,7 +11,7 @@ Mean absolute error over 7 test days:
 - ARIMA(1,1,1)x(1,0,0,24): 0.98 C
 - ARIMA(2,1,0): 0.99 C
 - ARIMA(2,1,0)x(0,1,1,24): 1.16 C
-- Naive, repeat last value: 1.22 C
+- Naive, repeat last value: 1.22 C   
 
 The two best models were about 20% better than the naive forecast.
 
