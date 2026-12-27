@@ -20,7 +20,7 @@ The two best models were about 20% better than the naive forecast.
 ## Limitations
 - One month, one station, winter weather only.
 - The two best models are practically equal (0.01 C difference).   
-- Forecasts are almost flat. Sudden weather changes are not predicted.
+- Forecasts are almost flat. Sudden weather changes are not predicted.    
 - Seven test days is a small sample.   
 
 ## Data
