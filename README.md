@@ -1,4 +1,4 @@
-# Short-term temperature forecasting for Jyväskylä with ARIMA
+# Short-term temperature forecasting for Jyväskylä with ARIMA   
 
 Can a simple ARIMA model forecast the next 24 hours of temperature better
 than the simplest guess, "repeat the last value"? Tested on hourly measured
