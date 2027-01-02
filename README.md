@@ -30,5 +30,5 @@ A copy is saved in fmi_jyvaskyla_hourly.csv.
 
 ## How to run
 pip install -r requirements.txt
-Then open jyvaskyla_arima.ipynb and run all cells.    
+Then open jyvaskyla_arima.ipynb and run all cells.        
 
